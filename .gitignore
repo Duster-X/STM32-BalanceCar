@@ -1,0 +1,55 @@
+# ==========================================
+# Keil MDK-ARM Build Outputs & Intermediates
+# ==========================================
+MDK-ARM/STM32 BalanceCar/
+MDK-ARM/DebugConfig/
+MDK-ARM/RTE/
+MDK-ARM/build.log
+
+*.o
+*.d
+*.crf
+*.axf
+*.hex
+*.bin
+*.elf
+*.lnp
+*.map
+*.sct
+*.htm
+*.dep
+*.lst
+*.iex
+*.fed
+*.tra
+*.build_log.htm
+
+# Keil uVision user-specific & cache files (keep *.uvprojx)
+*.uvguix.*
+*.uvoptx
+._cache_UV4.exe
+
+# ==========================================
+# STM32CubeMX (keep *.ioc)
+# ==========================================
+.mxproject
+mx.scratch
+
+# ==========================================
+# Python (HostApp)
+# ==========================================
+__pycache__/
+*.py[cod]
+*$py.class
+.venv/
+venv/
+
+# ==========================================
+# OS / Editor / Temp
+# ==========================================
+.DS_Store
+Thumbs.db
+Desktop.ini
+*.bak
+*.tmp
+*.log

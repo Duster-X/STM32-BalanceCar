@@ -1,0 +1,56 @@
+{
+  "Default": {
+    "bal_kp": 225.0,
+    "bal_kd": 12.0,
+    "vel_kp": 200.0,
+    "vel_ki": 0.2,
+    "turn_kp": 25.0,
+    "turn_kd": 3.5,
+    "mech_zero": 1.0
+  },
+  "Tile (Smooth)": {
+    "bal_kp": 170.0,
+    "bal_kd": 0.8,
+    "vel_kp": 75.0,
+    "vel_ki": 0.35,
+    "turn_kp": 22.0,
+    "turn_kd": 3.5,
+    "mech_zero": 0.0
+  },
+  "Carpet (Firm)": {
+    "bal_kp": 210.0,
+    "bal_kd": 0.95,
+    "vel_kp": 95.0,
+    "vel_ki": 0.45,
+    "turn_kp": 28.0,
+    "turn_kd": 3.8,
+    "mech_zero": 0.0
+  },
+  "1": {
+    "bal_kp": 225.0,
+    "bal_kd": 12.0,
+    "vel_kp": 200.0,
+    "vel_ki": 0.2,
+    "turn_kp": 25.0,
+    "turn_kd": 3.5,
+    "mech_zero": 1.0
+  },
+  "2": {
+    "bal_kp": 250.0,
+    "bal_kd": 15.0,
+    "vel_kp": 250.0,
+    "vel_ki": 0.6,
+    "turn_kp": 50.0,
+    "turn_kd": 3.5,
+    "mech_zero": 1.0
+  },
+  "3": {
+    "bal_kp": 250.0,
+    "bal_kd": 15.0,
+    "vel_kp": 250.0,
+    "vel_ki": 0.6,
+    "turn_kp": 200.0,
+    "turn_kd": 5.0,
+    "mech_zero": 1.0
+  }
+}
